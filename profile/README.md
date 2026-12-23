@@ -14,13 +14,13 @@
 
 ### Evaluating Autonomous AI Agents on Scientific Discovery Workflows in Materials Research
 
-**MatterBench** is a containerized benchmark of **109 finalized research workflows** co-developed with collaborating research groups across **Tsinghua University**, **Peking University**, **UC Berkeley**, and **Shanghai AI Laboratory**. Spanning **11 material systems (`M1–M11`)** and **8 research activities (`T1–T8`)**, every task runs inside an isolated Harbor Linux sandbox and is graded under strict **Outcome-Only `0/1`** verification inside a separate networkless verifier container.
+**MatterBench** is a containerized benchmark of **109 finalized research workflows** co-developed with collaborating research groups across **Tsinghua University**, **Peking University**, and **Shanghai AI Laboratory**. Spanning **11 material systems (`M1–M11`)** and **8 research activities (`T1–T8`)**, every task runs inside an isolated Harbor Linux sandbox and is graded under strict **Outcome-Only `0/1`** verification inside a separate networkless verifier container.
 
 - **Public Leaderboard:** [https://matterbench.github.io/](https://matterbench.github.io/)
 - **Benchmark Repository (`Private` during pre-release):** [MatterBench/MatterBench](https://github.com/MatterBench/MatterBench)
 
 <p align="center">
-  <img src="./assets/institutions-strip.png" width="880" alt="Collaborating Institutions: Tsinghua University, Peking University, UC Berkeley, and Shanghai AI Laboratory">
+  <img src="./assets/institutions-strip.png" width="880" alt="Collaborating Institutions: Tsinghua University, Peking University, and Shanghai AI Laboratory">
 </p>
 
 <p align="center">
