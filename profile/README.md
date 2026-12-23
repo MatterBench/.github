@@ -24,7 +24,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/taxonomy-matrix.png" width="900" alt="MatterBench 11x8 Two-Dimensional Task Taxonomy Matrix">
+  <img src="./assets/taxonomy-distribution.png" width="900" alt="MatterBench soft-label task coverage across 11 material systems (M1-M11) and 8 research activities (T1-T8)">
 </p>
 
 <p align="center">
