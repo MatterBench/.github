@@ -7,14 +7,14 @@
 
 <p align="center">
   <a href="https://matterbench.github.io/"><img alt="Public Leaderboard" src="./assets/readme-leaderboard-badge.svg"></a>
-  <a href="https://matterbench.github.io/"><img alt="109 Finalized Tasks" src="./assets/readme-tasks-badge.svg"></a>
+  <a href="https://matterbench.github.io/"><img alt="112 Finalized Tasks" src="./assets/readme-tasks-badge.svg"></a>
   <img alt="Harbor 2-Container Format" src="./assets/readme-harbor-badge.svg">
   <img alt="Outcome-Only 0/1 Scoring" src="./assets/readme-scoring-badge.svg">
 </p>
 
 ### Evaluating AI agents on materials science and chemistry research
 
-**MatterBench** comprises **109 tasks** drawn from real research across **Tsinghua University**, **Peking University**, and **Shanghai AI Laboratory**. Tasks span **11 material systems (`M1–M11`)** and **8 research activities (`T1–T8`)**, running in isolated Harbor Linux containers with pass/fail (`0/1`) grading in separate networkless verifiers.
+**MatterBench** comprises **112 tasks** drawn from real research across **Tsinghua University**, **Peking University**, and **Shanghai AI Laboratory**. Tasks span **11 material systems (`M1–M11`)** and **8 research activities (`T1–T8`)**, running in isolated Harbor Linux containers with pass/fail (`0/1`) grading in separate networkless verifiers.
 
 - **Public Leaderboard:** [https://matterbench.github.io/](https://matterbench.github.io/)
 - **Benchmark Repository (`Private` during pre-release):** [MatterBench/MatterBench](https://github.com/MatterBench/MatterBench)

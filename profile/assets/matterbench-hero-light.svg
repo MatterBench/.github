@@ -58,7 +58,7 @@
   <!-- Stat pills -->
   <g transform="translate(142,148)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600">
     <rect x="0" y="0" width="142" height="30" rx="8" fill="#FFFFFF" stroke="#CBD5E1"/>
-    <text x="71" y="19.5" text-anchor="middle" fill="#0F766E">109 Finalized Tasks</text>
+    <text x="71" y="19.5" text-anchor="middle" fill="#0F766E">112 Finalized Tasks</text>
 
     <rect x="152" y="0" width="128" height="30" rx="8" fill="#FFFFFF" stroke="#CBD5E1"/>
     <text x="216" y="19.5" text-anchor="middle" fill="#1D4ED8">M1–M11 × T1–T8</text>
